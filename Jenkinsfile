@@ -5,7 +5,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git 'https://github.com/shettysinchana/java1.git'
+                echo 'fetching code from git'
             }
         }
 
